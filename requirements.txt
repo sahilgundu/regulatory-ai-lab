@@ -1,0 +1,7 @@
+# Minimal research environment
+notebook
+matplotlib
+numpy
+scipy
+pandas
+scikit-learn
